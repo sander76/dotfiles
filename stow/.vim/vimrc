@@ -183,3 +183,10 @@ augroup END
 
 " Clear search highlighting with <Esc> or leader-h
 nnoremap <Esc> :nohlsearch<CR><Esc>
+
+" Ctrl-S to save (also insert and visual modes)
+nnoremap <C-s> :write<CR>
+inoremap <C-s> <Esc>:write<CR>
+vnoremap <C-s> <Esc>:write<CR>gv
+" NOTE: many terminals intercept Ctrl-S as flow control (freezes output).
+" If that happens, disable it in your shell rc with: stty -ixon
