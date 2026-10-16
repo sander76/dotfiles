@@ -190,3 +190,39 @@ inoremap <C-s> <Esc>:write<CR>
 vnoremap <C-s> <Esc>:write<CR>gv
 " NOTE: many terminals intercept Ctrl-S as flow control (freezes output).
 " If that happens, disable it in your shell rc with: stty -ixon
+
+" Quitting with :q on a modified buffer prompts:
+" [y]es save & quit, [n]o discard & quit, [c]ancel stay
+function! s:QuitPrompt(bang) abort
+    if a:bang
+        quit!
+        return
+    endif
+    if !&modified
+        quit
+        return
+    endif
+    let l:choice = confirm("Save changes before quitting?",
+                          \ "&Yes - save and quit\n&No - discard and quit\n&Cancel - stay in file", 1)
+    if l:choice == 1
+        if empty(expand('%'))
+            let l:name = input('File has no name. Save as: ')
+            if empty(l:name)
+                echo "Quit cancelled."
+                return
+            endif
+            execute 'saveas' fnameescape(l:name)
+        else
+            write
+        endif
+        quit
+    elseif l:choice == 2
+        quit!
+    else
+        echo "Quit cancelled."
+    endif
+endfunction
+
+command! -bang Q call s:QuitPrompt(<q-bang>)
+" Type :q (or :q!) and it expands to our prompted version
+cabbrev q Q
