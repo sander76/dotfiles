@@ -1,12 +1,12 @@
 let g:netrw_dirhistmax  =10
-let g:netrw_dirhistcnt =8
+let g:netrw_dirhistcnt =2
+let g:netrw_dirhist_2='/Users/sander.teunissen/alliander/gaas-gim-workflows/.github/workflows'
+let g:netrw_dirhist_1='/Users/sander.teunissen/alliander/gaas-cgp-kafka-client-python/main/gaas_cgp_kafka_client/message_handlers'
+let g:netrw_dirhist_0='/Users/sander.teunissen/alliander/gaas-cgp-kafka-client-python/main/gaas_cgp_kafka_client'
+let g:netrw_dirhist_9='/Users/sander.teunissen/alliander/gaas-cgp-kafka-client-python/main'
 let g:netrw_dirhist_8='/Users/sander.teunissen/repos/dotfiles/scripts'
 let g:netrw_dirhist_7='/Users/sander.teunissen/alliander/gaas-gim-gcp/.idea'
 let g:netrw_dirhist_6='/Users/sander.teunissen/Library/Application Support/JetBrains/PyCharm2026.3/workspace'
 let g:netrw_dirhist_5='/Users/sander.teunissen/alliander/gaas-gim-gcp/main/.idea'
 let g:netrw_dirhist_4='/Users/sander.teunissen/repos/test_repo'
 let g:netrw_dirhist_3='/Users/sander.teunissen/alliander/gaas-gim-gij/main/helm'
-let g:netrw_dirhist_2='/Users/sander.teunissen/alliander/gaas-gim-gij/main/helm/templates'
-let g:netrw_dirhist_1='/Users/sander.teunissen/alliander/gaas-gim-gitops-jodocus/main/apps/gaas-gim-giir'
-let g:netrw_dirhist_0='/Users/sander.teunissen/alliander/gaas-gim-gitops-jodocus/main/apps'
-let g:netrw_dirhist_9='/Users/sander.teunissen/alliander/gaas-gim-gitops-jodocus/main'
