@@ -141,3 +141,4 @@ source "$HOME/repos/dotfiles/macstow/env_act.zsh"
 autoload -Uz add-zsh-hook
 add-zsh-hook chpwd env_act
 
+export PATH="$PATH:/Applications/KeePassXC.app/Contents/MacOS"
