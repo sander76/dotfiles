@@ -28,6 +28,7 @@ let g:NERDTreeMapJumpParent = '<Nop>'
 let g:NERDTreeMapQuit = 'q'
 let g:NERDTreeMapRename = 'c'
 let g:NERDTreeQuitOnOpen = 1
+let g:NERDTreeHijackNetrw = 0
 
 
 autocmd FileType nerdtree nnoremap <buffer> y <Action>(Copy)
