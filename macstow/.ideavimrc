@@ -13,10 +13,11 @@ map <C-w>L <Action>(MoveEditorToOppositeTabGroup)
 map <C-Tab> <Action>(NextTab)
 map <C-S-Tab> <Action>(PreviousTab)
 
-map <c-s> :w<CR>
-imap <c-s> <C-o>:w<CR>
 map ]d <Action>(GotoNextError)
 map [d <Action>(GotoPreviousError)
+
+map <c-s> <Action>(SaveDocument)<Action>(Tool_External Tools_ruff isort)<Action>(Tool_External Tools_ruff format)<Action>(SynchronizeCurrentFile)
+imap <c-s> <Esc><Action>(SaveDocument)<Action>(Tool_External Tools_ruff isort)<Action>(Tool_External Tools_ruff format)<Action>(SynchronizeCurrentFile)
 
 nnoremap - :NERDTreeFind<CR>
 inoremap jj <Esc>
