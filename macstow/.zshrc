@@ -2,7 +2,6 @@ HISTFILE=~/.zsh_history
 HISTSIZE=10000
 SAVEHIST=10000
 
-eval "$(/Users/sander.teunissen/.local/bin/mise activate zsh)" # added by https://mise.run/zsh
 
 # zsh history stuff. `man  zshoptions` for more info
 # or https://zsh.sourceforge.io/Doc/Release/Options.html
