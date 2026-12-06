@@ -1,0 +1,10 @@
+{
+  "context_servers": {
+    "solidcraft": {
+      "args": [
+        "mcp"
+      ],
+      "command": "/tmp/.mount_solidcIhiGOO/usr/bin/solidcraft-cli"
+    }
+  }
+}
