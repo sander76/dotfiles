@@ -69,7 +69,7 @@ source <(fzf --zsh)
 # fzf and keybindings.
 # Set up fzf key bindings and fuzzy completion, but disable Ctrl-T and Alt-C
 # FZF_ALT_C_COMMAND= source <(fzf --zsh)
-export FZF_DEFAULT_COMMAND='find . \( -name .venv -o -name .git -o -name .versify_cache -o -name __pycache__ \) -prune -o -print'
+export FZF_DEFAULT_COMMAND='find . \( -name .venv -o -name .git -o -name .versify_cache -o -name __pycache__ -o -name .nox \) -prune -o -print'
 
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 export FZF_CTRL_T_OPTS="
@@ -114,13 +114,13 @@ APPLESCRIPT
 }
 
 _fd_py_widget() {
-    selection=$(from_buffer | tail -n 100 | selektor - \
-        "[\w\/\-\.]+\.py" \
-        "[\w\/\-\.]+\.toml" \
-        "[\w\/\-\.]+\.py:\d{1,4}" \
-        "[\w\/\-\.]+\.py:\d{1,4}:\d{1,4}" \
-        "[\w\/\-\.]+\.py::[\w\-\.]+" \
-    )
+    selection=$(from_buffer | tail -n 100 | selektor - $HOME/repos/dotfiles/macstow/selektor/config.py)
+#         "[\w\/\-\.]+\.py" \
+#         "[\w\/\-\.]+\.toml" \
+#         "[\w\/\-\.]+\.py:\d{1,4}" \
+#         "[\w\/\-\.]+\.py:\d{1,4}:\d{1,4}" \
+#         "[\w\/\-\.]+\.py::[\w\-\.]+" \
+#     )
   BUFFER+="$selection"
   CURSOR=${#BUFFER}
   zle reset-prompt # to clean up messy prompt
