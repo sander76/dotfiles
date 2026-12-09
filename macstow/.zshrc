@@ -73,9 +73,10 @@ export FZF_DEFAULT_COMMAND='find . \( -name .venv -o -name .git -o -name .versif
 
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 export FZF_CTRL_T_OPTS="
-  --bind 'ctrl-d:reload(find . \( -name .venv -o -name .git -o -name .versify_cache -o -name __pycache__ \) -prune -o -type d -print)'
+  --bind 'ctrl-d:reload(find . \( -name .venv -o -name .git -o -name .versify_cache -o -name __pycache__ -o -name .nox \) -prune -o -type d -print)'
   "
 export FZF_DEFAULT_OPTS='--bind=shift-tab:up,tab:down'
+source "$HOME/repos/dotfiles/macstow/fzf_scripts/fzf-git.sh"
 
 alias l='ls -lah --color=auto'
 alias gwt='~/repos/dotfiles/scripts/worktree-checkout.sh'
@@ -85,7 +86,8 @@ alias gpf="git push --force-with-lease --force-if-includes"
 alias grbc="git rebase --continue"
 alias gcm="git commit -m"
 alias gs="git status"
-alias gd="git difftool"
+alias gd="git difftool HEAD"
+alias gdm="git difftool $(git merge-base main HEAD)"
 alias notes="vi ~/alliander/notes.md"
 alias vimdiff="vim -d"
 

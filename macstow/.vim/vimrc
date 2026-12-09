@@ -42,6 +42,7 @@ set formatoptions-=t
 set completeopt=menu,popup
 set wildoptions=pum,tagfile
 set cursorline
+set rtp+=/opt/homebrew/opt/fzf
 " True color support (guards for older Vims / non-GUI terminals)
 if has('termguicolors')
     set termguicolors
