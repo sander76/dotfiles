@@ -11,6 +11,7 @@
 
 [diff]
 	colorMoved = default
+	tool = nvimdiff
 
 [interactive]
 	diffFilter = delta --color-only
@@ -61,3 +62,7 @@
 
 [includeIf "gitdir:~/repos/"]
 	path = ~/repos/.gitconfig
+[difftool]
+	prompt = false
+[difftool "nvimdiff"]
+    cmd = "nvim -d \"$REMOTE\" \"$LOCAL\""

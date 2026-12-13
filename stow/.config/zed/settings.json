@@ -4,7 +4,7 @@
       "args": [
         "mcp"
       ],
-      "command": "/tmp/.mount_solidcIhiGOO/usr/bin/solidcraft-cli"
+      "command": "/home/sander/.local/bin/solidcraft-cli"
     }
   }
 }

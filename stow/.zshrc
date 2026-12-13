@@ -44,25 +44,20 @@ zle -N zle-line-init
 
 # Ensure cursor resets to default block/color when the shell exits or a command runs.
 precmd_functions+=(_reset_cursor_default)
-function _reset_cursor_default() {
-  echo -ne '\e[2 q'
-  echo -ne '\e]112\a'
-}
-
-
-
 autoload -Uz compinit
 # Using -C to skip compaudit security check (~130ms faster)
 # Run `rm ~/.zcompdump && compinit` manually after installing new completions
 compinit -C
 
-
+# edit the command line inside your editor.
+autoload -Uz edit-command-line
+zle -N edit-command-line
+bindkey '^x^e' edit-command-line
 
 # Preferred editor for local and remote sessions
 if [[ -n $SSH_CONNECTION ]]; then
-  export EDITOR='nano'
+  export EDITOR='vi'
 else
-  # export EDITOR='micro'
   export EDITOR='nvim'
 fi
 export PIP_REQUIRE_VIRTUALENV=true
