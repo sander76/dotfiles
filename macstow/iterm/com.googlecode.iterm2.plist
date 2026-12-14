@@ -418,7 +418,20 @@ Copy Mode</string>
 			<key>Version</key>
 			<integer>2</integer>
 		</dict>
-		<key>0x6c-0x40000-0x25-0x1</key>
+		<key>0x68-0x1000000-0x4-0x1</key>
+		<dict>
+			<key>Action</key>
+			<integer>18</integer>
+			<key>Apply Mode</key>
+			<integer>0</integer>
+			<key>Escaping</key>
+			<integer>2</integer>
+			<key>Text</key>
+			<string></string>
+			<key>Version</key>
+			<integer>2</integer>
+		</dict>
+		<key>0x6c-0x1000000-0x25-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>19</integer>
@@ -545,6 +558,8 @@ Copy Mode</string>
 	<key>HapticFeedbackForEsc</key>
 	<false/>
 	<key>HideScrollbar</key>
+	<true/>
+	<key>HideTabNumber</key>
 	<true/>
 	<key>HotkeyMigratedFromSingleToMulti</key>
 	<true/>
@@ -1226,13 +1241,13 @@ Copy Mode</string>
 				<key>Alpha Component</key>
 				<real>0.5</real>
 				<key>Blue Component</key>
-				<real>0.0</real>
+				<real>0.569061279296875</real>
 				<key>Color Space</key>
 				<string>sRGB</string>
 				<key>Green Component</key>
-				<real>0.1491314172744751</real>
+				<real>0.53535122729539109</real>
 				<key>Red Component</key>
-				<real>1</real>
+				<real>0.070200724290408648</real>
 			</dict>
 			<key>Badge Color (Light)</key>
 			<dict>
@@ -1659,9 +1674,13 @@ Copy Mode</string>
 			<array/>
 			<key>Terminal Type</key>
 			<string>xterm-256color</string>
+			<key>Title Components</key>
+			<integer>4</integer>
 			<key>Transparency</key>
 			<real>0.0</real>
 			<key>Unlimited Scrollback</key>
+			<false/>
+			<key>Use Active Pane Border (Dark)</key>
 			<false/>
 			<key>Use Bold Font</key>
 			<true/>
@@ -1735,7 +1754,7 @@ Copy Mode</string>
 	<key>StretchTabsToFillBar</key>
 	<false/>
 	<key>TabStyleWithAutomaticOption</key>
-	<integer>6</integer>
+	<integer>5</integer>
 	<key>TabViewType</key>
 	<integer>0</integer>
 	<key>TabsHaveCloseButton</key>

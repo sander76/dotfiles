@@ -87,7 +87,7 @@ alias grbc="git rebase --continue"
 alias gcm="git commit -m"
 alias gs="git status"
 alias gd="git difftool HEAD"
-alias gdm="git difftool $(git merge-base main HEAD)"
+alias gdm='git difftool $(git merge-base main HEAD)'
 alias notes="vi ~/alliander/notes.md"
 alias vimdiff="vim -d"
 
@@ -100,6 +100,7 @@ alias py="ptpython"
 # cd into the root of the git folder.
 alias r='cd $(git rev-parse --show-toplevel)'
 alias gitopen='gh browse -b $(git branch --show-current)'
+alias config='/usr/bin/git --git-dir=$HOME/repos/dots --work-tree=$HOME'
 
 bindkey '^[[Z' reverse-menu-complete
 zstyle ':completion:*' menu select interactive
