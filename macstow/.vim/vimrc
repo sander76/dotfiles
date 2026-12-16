@@ -197,7 +197,27 @@ augroup vimrc_python
     autocmd FileType python setlocal foldmethod=indent
     autocmd FileType python setlocal foldlevel=99
     autocmd FileType python match pythonSpaceError /\s\+$/
+    autocmd BufWritePost *.py call FormatPython()
 augroup END
+
+function! FormatPython() abort
+    let l:file = shellescape(expand('%:p'))
+    let l:output = system('ruff check --select I --fix ' . l:file)
+    if v:shell_error
+        let l:error = 'ruff check failed: ' . l:output
+        edit!
+        echoerr l:error
+        return
+    endif
+
+    let l:output = system('ruff format ' . l:file)
+    let l:failed = v:shell_error
+    let l:error = l:failed ? 'ruff format failed: ' . l:output : ''
+    edit!
+    if l:failed
+        echoerr l:error
+    endif
+endfunction
 
 nnoremap - :execute 'edit' fnameescape(expand('%:p:h'))<CR>
 
