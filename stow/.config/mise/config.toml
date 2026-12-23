@@ -2,6 +2,7 @@
 bat = "latest"
 bitwarden = "latest"
 delta = "latest"
+exiftool = "latest"
 fd = "latest"
 fzf = "latest"
 "github:1broseidon/cymbal" = "latest"
