@@ -17,7 +17,7 @@ lazydocker = "latest"
 lazygit = "latest"
 neovim = "latest"
 node = "latest"
-opencode = { version = "v2", allow_builds = ["@opencode/cli"] }
+opencode = "latest"
 pi = "latest"
 "pypi:llm" = "latest"
 rclone = "latest"

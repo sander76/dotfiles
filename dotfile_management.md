@@ -100,7 +100,10 @@ config checkout
 
 Set the flag showUntrackedFiles to no on this specific (local) repository:
 
-1config config --local status.showUntrackedFiles no
+```
+config config --local status.showUntrackedFiles no
+```
+
 You're done, from now on you can now type config commands to add and update your dotfiles:
 
 ```
